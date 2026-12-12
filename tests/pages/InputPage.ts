@@ -24,7 +24,7 @@ export class InputPage {
     //2.Initialize the properties in the constructor   
     constructor(page: Page) {
         this.page = page;
-        this.page2 = page.locator('https://practice.expandtestingcom/');
+        this.page2 = page.locator('https://practice.expandtesting.com/');
         this.title = page.locator('h1');
         this.numberInput = page.getByRole('spinbutton', { name: 'Input: Number' });
         this.inputText = page.getByRole('textbox', { name: 'Input: Text' });
