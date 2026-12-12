@@ -48,7 +48,7 @@ export class InputPage {
         await this.page.goto('https://practice.expandtesting.com/inputs');
     }
     async goToRegularPage() {
-        await this.page.goto('https://practice.expandtesting.com/');
+        await this.page.goto('https://practice.expandtesting');
     }
 
     async fillUpForm(veces: number, texto: string, password: string, fecha: string) {
